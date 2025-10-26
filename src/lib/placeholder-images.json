@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "class-photo-1",
+      "description": "A wide shot of a classroom full of students.",
+      "imageUrl": "https://picsum.photos/seed/class1/1200/800",
+      "imageHint": "classroom students"
+    },
+    {
+      "id": "teacher-avatar-1",
+      "description": "Avatar for a teacher.",
+      "imageUrl": "https://picsum.photos/seed/t1/100/100",
+      "imageHint": "person portrait professional"
+    },
+    {
+      "id": "student-avatar-1",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "student-avatar-2",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s2/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "student-avatar-3",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s3/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "student-avatar-4",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s4/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "student-avatar-5",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s5/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "student-avatar-6",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s6/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "student-avatar-7",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s7/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "student-avatar-8",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s8/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "student-avatar-9",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s9/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "student-avatar-10",
+      "description": "Avatar for a student.",
+      "imageUrl": "https://picsum.photos/seed/s10/100/100",
+      "imageHint": "person portrait"
+    }
+  ]
+}
